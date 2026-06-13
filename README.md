@@ -16,7 +16,15 @@ AI coding assistants can struggle with the rapid pace of API changes in modern f
 
 ## Installation
 
-To add this skill to your agent's environment:
+You can install this skill automatically in your agentic workspace by running:
+
+```bash
+npx skills add https://github.com/gasatrya/tanstack-drizzle-d1
+```
+
+### Manual Installation
+
+Alternatively, you can install it manually:
 
 1. Copy or clone this folder into your agent's custom skills directory:
    - **Windows:** `%USERPROFILE%\.gemini\config\skills\tanstack-drizzle-d1`
